@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-04 05:49",
+  "updated_at": "2026-12-04 19:29",
   "is_demo": false,
-  "article_count": 0,
-  "articles": []
+  "article_count": 1,
+  "articles": [
+    {
+      "source": "Sky Sports",
+      "trust": "★★★★☆",
+      "title_en": "Brighton latest: Dunk to miss third game in a row",
+      "url": "https://www.skysports.com/football/live-blog/12040/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "image_url": "https://e1.365dm.com/26/08/1920x1080/skysports-brighton-club-blog_7326693.jpg?20260820165121",
+      "published": "2026-12-04",
+      "title_ja": "ブライトン latest: Dunk to miss third game in a row",
+      "summary_ja": "",
+      "category": "移籍",
+      "is_new": true,
+      "id": "2026-12-04-brighton-transfers-latest-news-rumours-a"
+    }
+  ]
 }
