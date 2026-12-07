@@ -1,20 +1,6 @@
 {
-  "updated_at": "2026-12-06 11:00",
+  "updated_at": "2026-12-07 11:12",
   "is_demo": false,
-  "article_count": 1,
-  "articles": [
-    {
-      "source": "Sky Sports",
-      "trust": "★★★★☆",
-      "title_en": "Brighton latest: Hurzeler: No panic over goal drought",
-      "url": "https://www.skysports.com/football/live-blog/12040/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "image_url": "https://e1.365dm.com/26/08/1920x1080/skysports-brighton-club-blog_7326693.jpg?20260820165121",
-      "published": "2026-12-05",
-      "title_ja": "ブライトン latest: Hurzeler: No panic over goal drought",
-      "summary_ja": "",
-      "category": "移籍",
-      "is_new": true,
-      "id": "2026-12-05-brighton-transfers-latest-news-rumours-a"
-    }
-  ]
+  "article_count": 0,
+  "articles": []
 }
