@@ -1,20 +1,6 @@
 {
-  "updated_at": "2026-12-11 19:45",
+  "updated_at": "2026-12-12 19:51",
   "is_demo": false,
-  "article_count": 1,
-  "articles": [
-    {
-      "source": "Sky Sports",
-      "trust": "★★★★☆",
-      "title_en": "Brighton latest: 'Everyone thought Monaco game was over,' says Hurzeler",
-      "url": "https://www.skysports.com/football/live-blog/12040/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "image_url": "https://e1.365dm.com/26/08/1920x1080/skysports-brighton-club-blog_7326693.jpg?20260820165121",
-      "published": "2026-12-10",
-      "title_ja": "ブライトン latest: 'Everyone thought Monaco game was over,' says Hurzeler",
-      "summary_ja": "",
-      "category": "移籍",
-      "is_new": true,
-      "id": "2026-12-10-brighton-transfers-latest-news-rumours-a"
-    }
-  ]
+  "article_count": 0,
+  "articles": []
 }
