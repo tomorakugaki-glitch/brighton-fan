@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-22 11:31",
+  "updated_at": "2026-12-23 09:57",
   "is_demo": false,
-  "article_count": 0,
-  "articles": []
+  "article_count": 1,
+  "articles": [
+    {
+      "source": "BBC Sport",
+      "trust": "★★★★☆",
+      "title_en": "Ruiz leaves Brighton after only four months",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03f6/live/b7da8b20-fe39-11f1-956f-bf3173795f07.jpg",
+      "published": "2026-12-23",
+      "title_ja": "Ruiz leaves ブライトン after only four months",
+      "summary_ja": "Arturo Ruiz leaves his position as ブライトン manager just four months after joining on the eve of the Women's Super League season.",
+      "category": "クラブ",
+      "is_new": true,
+      "id": "2026-12-23-cw8ddj7810j0o-at-medium-rss-at-campaign-"
+    }
+  ]
 }
