@@ -1,20 +1,6 @@
 {
-  "updated_at": "2026-12-30 10:45",
+  "updated_at": "2026-12-31 10:28",
   "is_demo": false,
-  "article_count": 1,
-  "articles": [
-    {
-      "source": "BBC Sport",
-      "trust": "★★★★☆",
-      "title_en": "Marmoush scores but Tottenham held at home by Brighton",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27c9/live/d7ce2fa0-03d8-11f2-857b-116d6e26972c.jpg",
-      "published": "2026-12-29",
-      "title_ja": "Marmoush scores but Tottenham held at home by ブライトン",
-      "summary_ja": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with ブライトン in the Premier League.",
-      "category": "試合",
-      "is_new": true,
-      "id": "2026-12-29-cr0jx666v1yjo-at-medium-rss-at-campaign-"
-    }
-  ]
+  "article_count": 0,
+  "articles": []
 }
